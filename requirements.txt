@@ -1,0 +1,8 @@
+# YouTube Transcript + Comment Scraper — Dependencies
+# Install: pip install -r requirements.txt
+
+google-api-python-client>=2.149.0
+youtube-transcript-api>=0.6.3
+python-dotenv>=1.1.0
+rich>=13.9.0
+pandas>=2.2.0
